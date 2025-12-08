@@ -5,18 +5,18 @@ sky:
     port: 3306
     database: sky_take_out
     username: root
-    password: 1234
+    password: ${sky.redis.database.password}
   alioss:
     endpoint: oss-cn-beijing.aliyuncs.com
     bucket-name: sky-itcast-moi
   redis:
     host: localhost
     port: 6379
-    password: 123456
+    password: ${spring.redis.password}
     database: 10
   wechat:
     privateKeyFilePath: D:\pay\apiclient_key.pem
-    apiV3Key: CZBK51236435wxpay435434323FFDuv3
+    apiV3Key: ${apiV3Key}
     weChatPayCertFilePath: D:\pay\wechatpay_166D96F876F45C7D07CE98952A96EC980368ACFC.pem
     notifyUrl: https://6e130aed.r34.cpolar.top/notify/paySuccess
     refundNotifyUrl: https://6e130aed.r34.cpolar.top/notify/refundSuccess
